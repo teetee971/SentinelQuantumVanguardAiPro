@@ -1,0 +1,11 @@
+G8 Firebase V3 — copie de laboratoire, APK_RELEASE=NO_GO.
+Dans Firebase Test Lab, Instrumentation, charger uniquement les deux
+APK V3 dans les champs App et Test. Ne pas les installer sur le Samsung.
+Un seul Medium Phone ARM 16 Kio API36, portrait, si quota gratuit.
+L’outil tente le bouton par les contrôles accessibles, puis, à défaut,
+ne tape que si l’activité ciblée a le focus et qu’un repère cyan unique
+est trouvé au même endroit sur deux images. La détection a été vérifiée
+hors Android sur une image réelle de V2 et trois cas négatifs.
+Le test exige un état d’analyse puis les valeurs OCR et QR attendues.
+L’APP est G8 exact côté produit ; seule la signature QA change.
+La V3 n’a pas été exécutée. Ne pas utiliser d’APK provenant de V1/V2.

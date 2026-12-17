@@ -1,0 +1,8 @@
+Checking patch app/proguard-rules.pro...
+Applied patch app/proguard-rules.pro cleanly.
+ app/proguard-rules.pro | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+commit_patch=c3731292d11353b3314a044063ee3c76ab7a0e96
+arbre_apres_patch=3e6e47be79203885fec659b665218339d95866c7
+fichiers=1071
+M	app/proguard-rules.pro

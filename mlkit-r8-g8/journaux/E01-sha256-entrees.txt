@@ -1,0 +1,3 @@
+70a5e9c4ba5ee9e16c9d8cc23a5e50a1517d2d0a18fca21d9620841b4da56e64  Sentinel-G8-correctif-MLKit-R8.zip
+d569e027ad7032c3e300c08dea9a79e2504573a3cb8ddd8b8d82daf60660e297  Sentinel-G8-Firebase-V3-sources.zip
+KIT_SHA256=OK

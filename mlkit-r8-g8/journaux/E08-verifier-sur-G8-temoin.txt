@@ -1,0 +1,5 @@
+Lcom/google/mlkit/common/internal/CommonComponentRegistrar;: CONSTRUCTEUR_ABSENT
+Lcom/google/mlkit/vision/barcode/internal/BarcodeRegistrar;: CONSTRUCTEUR_ABSENT
+Lcom/google/mlkit/vision/common/internal/VisionCommonRegistrar;: CONSTRUCTEUR_ABSENT
+Lcom/google/mlkit/vision/text/internal/TextRegistrar;: CONSTRUCTEUR_ABSENT
+MLKIT_DEX=FAIL

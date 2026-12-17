@@ -1,0 +1,4 @@
+package: name='com.sentinel.quantum' versionCode='31' versionName='1.0.17' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+targetSdkVersion:'36'
+  uses-implied-feature: name='android.hardware.bluetooth' reason='requested android.permission.BLUETOOTH permission, requested android.permission.BLUETOOTH_ADMIN permission, and targetSdkVersion > 4'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'

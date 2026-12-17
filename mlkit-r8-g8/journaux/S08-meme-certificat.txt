@@ -1,0 +1,3 @@
+APP  Signer #1 certificate SHA-256 digest: 65d141cfa7dbab81be153a8be05f953ba8fbb661417af0aa290d082df1ff2a71
+TEST Signer #1 certificate SHA-256 digest: 65d141cfa7dbab81be153a8be05f953ba8fbb661417af0aa290d082df1ff2a71
+MEME_CERTIFICAT=OUI

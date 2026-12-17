@@ -1,0 +1,21 @@
+--- a/app/proguard-rules.pro
++++ b/app/proguard-rules.pro
+@@ -9,3 +9,18 @@
+ # libphonenumber loads its country metadata by resource name.
+ -keep class com.google.i18n.phonenumbers.** { *; }
+ -dontwarn com.google.i18n.phonenumbers.**
++
++# ML Kit reads these four component class names from AndroidManifest.xml and
++# invokes their no-argument constructors reflectively.
++-keep class com.google.mlkit.common.internal.CommonComponentRegistrar {
++    <init>();
++}
++-keep class com.google.mlkit.vision.barcode.internal.BarcodeRegistrar {
++    <init>();
++}
++-keep class com.google.mlkit.vision.common.internal.VisionCommonRegistrar {
++    <init>();
++}
++-keep class com.google.mlkit.vision.text.internal.TextRegistrar {
++    <init>();
++}

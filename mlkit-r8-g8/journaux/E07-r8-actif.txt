@@ -1,0 +1,5 @@
+78:            minifyEnabled true
+80:            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+90:            commercialPreview {
+101:            minifyEnabled false
+fin

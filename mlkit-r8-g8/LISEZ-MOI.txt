@@ -1,0 +1,31 @@
+Sentinel G8 + correctif ML Kit R8 — APK de laboratoire (QA jetable). APK_RELEASE=NO_GO.
+Date : 2026-12-16 (heure de Toronto). Aucune exécution Android, aucun Firebase, aucune installation, aucune signature de production.
+
+BASE ET CORRECTIF
+- Kit privé : Sentinel-G8-correctif-MLKit-R8.zip, SHA-256 70a5e9c4ba5ee9e16c9d8cc23a5e50a1517d2d0a18fca21d9620841b4da56e64 (conforme), SHA256SUMS interne : 7/7 OK.
+- Arbre G8 avant patch : 72b1bb45f290dd9edf605dd3aaefab9d7f7dc3a1 (1071 fichiers), copie isolée /workspace/sentinel-dot/build-g8-mlkit-r8 (référence build-g8/source intacte, HEAD b40fc9d).
+- Arbre après patch : 3e6e47be79203885fec659b665218339d95866c7 (1071 fichiers). Seul fichier modifié : app/proguard-rules.pro (+15 lignes, 4 règles -keep <init>()). R8 reste actif (minifyEnabled true). Diff exact : diffs/patch-r8-applique.diff.
+- Overlay labo (arbre patché + 21 fichiers labo) : dc16bb4b27d2d7ef388f45358485131738620f24 (1092 fichiers) = c0b577f9 + patch (vérifié).
+
+BUILD (Gradle 9.8.0, AGP 9.4.1, compileSdk 37, JDK 17, --offline --rerun-tasks --no-build-cache)
+- :app:assembleCommercialPreview :app:bundleCommercialPreview :app:lintCommercialPreview + 4 suites JVM : BUILD SUCCESSFUL, rc 0.
+- APK non signé : 4ae198873d2ec7490569a33fbec94cd1509a0f8900d10d9d42fb1199d943f6e0 (122310873 o). AAB : 6f657707c9770819a5a8610fb7fad6f653ce6fb3ba98fcd50d03f7aea0421b92 (non livré ici).
+- Identité : com.sentinel.quantum, versionName 1.0.17, versionCode 31, targetSdk 36.
+- Contenu vs APK G8 (0233f8a6…) : 1171 entrées des deux côtés ; seules classes.dex, classes2.dex, assets/dexopt/baseline.prof et META-INF/version-control-info.textproto (commit local) diffèrent.
+
+CONTROLES STATIQUES
+- JVM : produit 2185/2185 passés, labo 43/43 passés ; 0 ajouté, 0 absent, 0 ignoré, 0 échec, 0 erreur, 0 statut changé vs G8 ; rc Gradle 0 et 0. COMPARAISON_G8=IDENTIQUE.
+- Manifeste identique à G8 ; permissions identiques à G8 ; 0 VpnService / BIND_VPN_SERVICE / wireguard (manifeste, entrées, DEX).
+- 16 Kio statique : zipalign -c -P 16 OK ; 23/23 .so stockées alignées ; 12/12 .so 64 bits LOAD 0x4000.
+- Vérificateur ML Kit (Verifier-MLKit-APK.py) : APK G8 témoin = 4 CONSTRUCTEUR_ABSENT (FAIL, défaut reproduit) ; nouvel APK non signé ET APP.apk signé = 4/4 PASS -> MLKIT_DEX=PASS_STATIQUE.
+
+SIGNATURE QA JETABLE (clé PKCS12 RSA 3072 créée dans /tmp, supprimée, jamais dans ce ZIP ni sur GitHub)
+- Certificat : CN=Sentinel QA jetable G8 MLKit, OU=Laboratoire fictif, O=Test uniquement, C=FR ; SHA-256 65d141cfa7dbab81be153a8be05f953ba8fbb661417af0aa290d082df1ff2a71.
+- APP.apk : 3da8d60132c565e83d434aaa1ce9709c47bfec8e8484e308663461103ad127de (v2+v3).
+- TEST.apk : ac43504d847d40d8462e0c0d8e4f835b8b7caf7fd47e87d21d370f6547e7dec7 (v3), même certificat (vérifié par apksigner).
+- Test V3 mis à jour : seule modification assets/identite.txt (SHA APP + certificat). Le code G8NativeProbe exige déjà : API 36, ARM64, Firebase virtuel, 16384 système (getconf) ET 16384 processus Sentinel (Os.sysconf), version 31/1.0.17, SHA APP, certificat, OCR=PASS « SENTINEL TEST 4729 », QR=PASS « SENTINEL-G8-QR-6042 ». Compilé avec android-37 android.jar (seule plateforme installée ; build.sh d'origine cite android-36), minSdk/targetSdk 36.
+
+CE QUI N'EST PAS PROUVÉ
+- Aucun PASS Android : OCR, QR et 16 Kio en exécution restent à mesurer par le prochain essai Firebase (non lancé). PASS ici = statique uniquement.
+- Ne pas réutiliser les APK V1/V2/V3 antérieurs.
+APK_RELEASE=NO_GO

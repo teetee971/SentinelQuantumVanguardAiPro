@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.sentinel.qualif.g8firebase" android:versionCode="3" android:versionName="3.0">
+  <uses-sdk android:minSdkVersion="36" android:targetSdkVersion="36"/>
+  <application android:label="Sentinel G8 Firebase — test seulement" android:allowBackup="false"/>
+  <instrumentation android:name=".G8NativeProbe" android:targetPackage="com.sentinel.quantum" android:label="Sentinel G8 OCR/QR"/>
+</manifest>

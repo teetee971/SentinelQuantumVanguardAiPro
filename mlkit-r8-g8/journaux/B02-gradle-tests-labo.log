@@ -1,0 +1,212 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+WARNING: The option setting 'android.aapt2FromMavenOverride=/workspace/sentinel-dot/android-sdk/build-tools/36.0.0/aapt2' is experimental.
+Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+The Configuration.setVisible(boolean) method has been deprecated. This is scheduled to be removed in Gradle 11. Consult the upgrading guide for further information: https://docs.gradle.org/9.8.0/userguide/upgrading_version_9.html#deprecate-visible-property
+Specifying 'org.gradle.java.installations.paths' as a project property on the command line has been deprecated. This is scheduled to be removed in Gradle 10. Instead, specify it as a Gradle property: '-Dorg.gradle.java.installations.paths=/workspace/rushcity17-apk/tools/jdk-17.0.21.1+2'. Consult the upgrading guide for further information: https://docs.gradle.org/9.8.0/userguide/upgrading_version_9.html#toolchain-project-properties
+
+> Task :wearable-security:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :wear-app:preBuild UP-TO-DATE
+> Task :wearable-contract:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :wear-app:preDebugBuild UP-TO-DATE
+> Task :wear-app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+> Task :app:generateDebugResources
+> Task :wear-app:packageDebugResources
+> Task :wear-app:processDebugNavigationResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :wearable-security:processResources NO-SOURCE
+> Task :wearable-security:processTestFixturesResources NO-SOURCE
+> Task :wearable-contract:processResources NO-SOURCE
+> Task :wear-app:parseDebugLocalResources
+> Task :app:parseDebugLocalResources
+> Task :app:javaPreCompileDebug
+> Task :wear-app:generateDebugRFile
+> Task :app:generateDebugRFile
+> Task :wear-app:javaPreCompileDebug
+> Task :wear-app:checkDebugAarMetadata
+> Task :wear-app:mapDebugSourceSetPaths
+> Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugAarMetadata
+> Task :app:compileDebugNavigationResources
+> Task :wear-app:compileDebugNavigationResources
+> Task :wear-app:mergeDebugResources
+> Task :wear-app:createDebugCompatibleScreenManifests
+> Task :wear-app:extractDeepLinksDebug
+> Task :wear-app:processDebugMainManifest
+> Task :wear-app:processDebugManifest
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :wear-app:processDebugManifestForPackage
+> Task :app:mergeDebugResources
+> Task :wear-app:processDebugResources
+> Task :wear-app:preDebugUnitTestBuild UP-TO-DATE
+> Task :wear-app:javaPreCompileDebugUnitTest
+> Task :wearable-contract:processTestResources NO-SOURCE
+> Task :wearable-security:processTestResources NO-SOURCE
+> Task :app:processDebugResources
+> Task :wearable-contract:compileKotlin
+> Task :wearable-security:compileKotlin
+> Task :wearable-contract:compileJava NO-SOURCE
+> Task :wearable-contract:classes UP-TO-DATE
+> Task :wearable-security:compileJava NO-SOURCE
+> Task :wearable-security:classes UP-TO-DATE
+> Task :wearable-security:jar
+> Task :wearable-contract:jar
+> Task :wearable-security:compileTestFixturesKotlin
+> Task :wearable-security:compileTestFixturesJava NO-SOURCE
+> Task :wearable-security:testFixturesClasses UP-TO-DATE
+> Task :wearable-security:testFixturesJar
+> Task :wearable-contract:compileTestKotlin
+> Task :wearable-contract:compileTestJava NO-SOURCE
+> Task :wearable-contract:testClasses UP-TO-DATE
+> Task :wearable-contract:test
+> Task :wearable-security:compileTestKotlin
+> Task :wearable-security:compileTestJava NO-SOURCE
+> Task :wearable-security:testClasses UP-TO-DATE
+> Task :wearable-security:test
+> Task :wear-app:compileDebugKotlin
+> Task :wear-app:compileDebugJavaWithJavac NO-SOURCE
+> Task :wear-app:processDebugJavaRes
+> Task :wear-app:bundleDebugClassesToRuntimeJar
+> Task :wear-app:bundleDebugClassesToCompileJar
+
+> Task :wear-app:compileDebugUnitTestKotlin
+Problem found: Kotlin compiler: UNUSED_EXPRESSION (id: kotlin:compiler:warning:UNUSED_EXPRESSION)
+  Kotlin compiler warning
+    Expression is unused.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/wear-app/src/test/java/com/sentinel/quantum/wear/WearableSecureTransportInboxTest.kt:77
+
+> Task :wear-app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :wear-app:processDebugUnitTestJavaRes
+> Task :wear-app:testDebugUnitTest
+> Task :app:kspDebugKotlin
+> Task :app:compileDebugKotlin
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'val isVoiceCapable: Boolean' is deprecated. Deprecated in Java.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/PhoneCoreLocalDiagnostics.kt:108
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'val LocalClipboardManager: ProvidableCompositionLocal<ClipboardManager>' is deprecated. Use LocalClipboard instead which supports suspend functions.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/SentinelDialerActivity.kt:898
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'fun ScrollableTabRow(selectedTabIndex: Int, modifier: Modifier = ..., containerColor: Color = ..., contentColor: Color = ..., edgePadding: Dp = ..., indicator: ComposableFunction1<List<TabPosition>, Unit> = ..., divider: ComposableFunction0<Unit> = ..., tabs: ComposableFunction0<Unit>): Unit' is deprecated. Replaced with PrimaryScrollableTabRow and SecondaryScrollableTabRow tab variants.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/SentinelDialerActivity.kt:1128
+Problem found: Kotlin compiler: UNNECESSARY_SAFE_CALL (id: kotlin:compiler:warning:UNNECESSARY_SAFE_CALL)
+  Kotlin compiler warning
+    Unnecessary safe call on a non-null receiver of type 'SentinelInCallService.CallSnapshot'.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/SentinelInCallActivity.kt:397
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'fun TabRow(selectedTabIndex: Int, modifier: Modifier = ..., containerColor: Color = ..., contentColor: Color = ..., indicator: ComposableFunction1<List<TabPosition>, Unit> = ..., divider: ComposableFunction0<Unit> = ..., tabs: ComposableFunction0<Unit>): Unit' is deprecated. Replaced with PrimaryTabRow and SecondaryTabRow.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/SmsComposeActivity.kt:613
+Problem found: Kotlin compiler: UNNECESSARY_SAFE_CALL (id: kotlin:compiler:warning:UNNECESSARY_SAFE_CALL)
+  Kotlin compiler warning
+    Unnecessary safe call on a non-null receiver of type 'JSONObject'.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/data/MapObservations.kt:65
+Problem found: Kotlin compiler: UNNECESSARY_SAFE_CALL (id: kotlin:compiler:warning:UNNECESSARY_SAFE_CALL)
+  Kotlin compiler warning
+    Unnecessary safe call on a non-null receiver of type 'JSONObject'.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/data/MapObservations.kt:67
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/security/InternationalNumberParser.kt:94
+Problem found: Kotlin compiler: OVERRIDE_DEPRECATION (id: kotlin:compiler:warning:OVERRIDE_DEPRECATION)
+  Kotlin compiler warning
+    This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/security/SentinelInCallService.kt:271
+Problem found: Kotlin compiler: UNNECESSARY_SAFE_CALL (id: kotlin:compiler:warning:UNNECESSARY_SAFE_CALL)
+  Kotlin compiler warning
+    Unnecessary safe call on a non-null receiver of type 'String'.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/security/WearOsDataLayerAdapter.kt:65
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'field SSID: String!' is deprecated. Deprecated in Java.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/security/WifiScanner.kt:213
+Problem found: Kotlin compiler: UNNECESSARY_SAFE_CALL (id: kotlin:compiler:warning:UNNECESSARY_SAFE_CALL)
+  Kotlin compiler warning
+    Unnecessary safe call on a non-null receiver of type '(Mutable)List<ScanResult.InformationElement!>'.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/security/WifiScanner.kt:309
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'fun rememberSwipeToDismissBoxState(initialValue: SwipeToDismissBoxValue = ..., confirmValueChange: (SwipeToDismissBoxValue) -> Boolean = ..., positionalThreshold: (Float) -> Float = ...): SwipeToDismissBoxState' is deprecated. confirmValueChange is deprecated without replacement. Rather than relying on a callback to veto state changes, the anchor set should not include disallowed anchors. See androidx.compose.foundation.samples.AnchoredDraggableDynamicAnchorsSample for an example of using dynamic anchors over confirmValueChange.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/ui/design/PhoneCoreWorkspace.kt:82
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'val LocalClipboardManager: ProvidableCompositionLocal<ClipboardManager>' is deprecated. Use LocalClipboard instead which supports suspend functions.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/ui/screens/EmailSecurityScreen.kt:35
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'fun TabRow(selectedTabIndex: Int, modifier: Modifier = ..., containerColor: Color = ..., contentColor: Color = ..., indicator: ComposableFunction1<List<TabPosition>, Unit> = ..., divider: ComposableFunction0<Unit> = ..., tabs: ComposableFunction0<Unit>): Unit' is deprecated. Replaced with PrimaryTabRow and SecondaryTabRow.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/main/java/com/sentinel/quantum/ui/screens/NetworkSurveillanceScreen.kt:386
+
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:kspDebugUnitTestKotlin
+
+> Task :app:compileDebugUnitTestKotlin
+Problem found: Kotlin compiler: UNUSED_EXPRESSION (id: kotlin:compiler:warning:UNUSED_EXPRESSION)
+  Kotlin compiler warning
+    Expression is unused.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/ai/SentinelAiExecutionSecurityTest.kt:100
+Problem found: Kotlin compiler: UNUSED_EXPRESSION (id: kotlin:compiler:warning:UNUSED_EXPRESSION)
+  Kotlin compiler warning
+    Expression is unused.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/ai/SentinelAiExecutionSecurityTest.kt:158
+Problem found: Kotlin compiler: RECEIVER_NULLABILITY_MISMATCH_BASED_ON_JAVA_ANNOTATIONS (id: kotlin:compiler:warning:RECEIVER_NULLABILITY_MISMATCH_BASED_ON_JAVA_ANNOTATIONS)
+  Kotlin compiler warning
+    Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/data/PersonalExposureTest.kt:16
+Problem found: Kotlin compiler: UNUSED_EXPRESSION (id: kotlin:compiler:warning:UNUSED_EXPRESSION)
+  Kotlin compiler warning
+    Expression is unused.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/security/BoundedPostResponseExecutorTest.kt:36
+Problem found: Kotlin compiler: UNUSED_EXPRESSION (id: kotlin:compiler:warning:UNUSED_EXPRESSION)
+  Kotlin compiler warning
+    Expression is unused.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/security/BoundedPostResponseExecutorTest.kt:40
+Problem found: Kotlin compiler: UNUSED_EXPRESSION (id: kotlin:compiler:warning:UNUSED_EXPRESSION)
+  Kotlin compiler warning
+    Expression is unused.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/security/CallScreeningResponseBoundaryTest.kt:26
+Problem found: Kotlin compiler: UNUSED_EXPRESSION (id: kotlin:compiler:warning:UNUSED_EXPRESSION)
+  Kotlin compiler warning
+    Expression is unused.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/security/CallScreeningResponseBoundaryTest.kt:88
+Problem found: Kotlin compiler: USELESS_IS_CHECK (id: kotlin:compiler:warning:USELESS_IS_CHECK)
+  Kotlin compiler warning
+    Check for instance is always 'true'.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/security/VpnGatewayCatalogTransportTest.kt:68
+Problem found: Kotlin compiler: PARAMETER_NAME_CHANGED_ON_OVERRIDE (id: kotlin:compiler:warning:PARAMETER_NAME_CHANGED_ON_OVERRIDE)
+  Kotlin compiler warning
+    The corresponding parameter in the supertype 'WearablePairingBackend' is named 'record'. This may cause problems when calling this function with named arguments.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/security/WearablePairingStoreTest.kt:74
+Problem found: Kotlin compiler: PARAMETER_NAME_CHANGED_ON_OVERRIDE (id: kotlin:compiler:warning:PARAMETER_NAME_CHANGED_ON_OVERRIDE)
+  Kotlin compiler warning
+    The corresponding parameter in the supertype 'WearableHandshakeVerifier' is named 'candidate'. This may cause problems when calling this function with named arguments.
+    Location: /workspace/sentinel-dot/build-g8-mlkit-r8-labo/app/src/test/java/com/sentinel/quantum/security/WearableSecureHandshakeCoordinatorTest.kt:50
+
+> Task :app:compileDebugUnitTestJavaWithJavac
+> Task :app:processDebugUnitTestJavaRes
+> Task :app:testDebugUnitTest
+
+[Incubating] Problems report is available at: file:///workspace/sentinel-dot/build-g8-mlkit-r8-labo/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 51s
+63 actionable tasks: 63 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.0/userguide/configuration_cache_enabling.html

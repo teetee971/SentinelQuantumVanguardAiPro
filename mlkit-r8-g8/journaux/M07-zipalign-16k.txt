@@ -1,0 +1,5 @@
+120961055 res/zq.xml (OK - compressed)
+120961365 res/zq1.xml (OK - compressed)
+120961808 res/zw.9.png (OK)
+120963364 resources.arsc (OK)
+Verification successful

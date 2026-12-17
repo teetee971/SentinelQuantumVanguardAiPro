@@ -1,0 +1,18 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Sentinel QA jetable G8 MLKit, OU=Laboratoire fictif, O=Test uniquement, C=FR
+Signer #1 certificate SHA-256 digest: 65d141cfa7dbab81be153a8be05f953ba8fbb661417af0aa290d082df1ff2a71
+Signer #1 certificate SHA-1 digest: 5a71071c0c9b4056aa9564aaf12df4093db72bad
+Signer #1 certificate MD5 digest: d96709fe0aec20e8230fafc5ce5826bb
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: d9c1bbadd87c28b8e5d69b9b346ce7b72e30dc31da5488c8e2299142e2d4be2f
+Signer #1 public key SHA-1 digest: 708f2fdec23e1095819b4e8baaf229ac8bcb62a1
+Signer #1 public key MD5 digest: 0f05e7ac2c7e9657bc70a54bb5c59351
+3da8d60132c565e83d434aaa1ce9709c47bfec8e8484e308663461103ad127de  /workspace/sentinel-dot/mlkit-r8-work/signe/APP.apk

@@ -1,0 +1,11 @@
+attendu=3da8d60132c565e83d434aaa1ce9709c47bfec8e8484e308663461103ad127de 65d141cfa7dbab81be153a8be05f953ba8fbb661417af0aa290d082df1ff2a71
+embarque=3da8d60132c565e83d434aaa1ce9709c47bfec8e8484e308663461103ad127de 65d141cfa7dbab81be153a8be05f953ba8fbb661417af0aa290d082df1ff2a71
+EMPREINTES_OK
+50844f17d861baccc74131c0a3c3f0625d4f19e6d94ce0df275cbcb3816df15e  -
+package: name='com.sentinel.qualif.g8firebase' versionCode='3' versionName='3.0' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+minSdkVersion:'36'
+targetSdkVersion:'36'
+    A: http://schemas.android.com/apk/res/android:compileSdkVersionCodename(0x01010573)="17" (Raw: "17")
+      E: instrumentation (line=4)
+        A: http://schemas.android.com/apk/res/android:name(0x01010003)=".G8NativeProbe" (Raw: ".G8NativeProbe")
+        A: http://schemas.android.com/apk/res/android:targetPackage(0x01010021)="com.sentinel.quantum" (Raw: "com.sentinel.quantum")

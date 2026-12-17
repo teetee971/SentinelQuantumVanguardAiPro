@@ -1,0 +1,1 @@
+so_stockees_alignees=23 so_non_alignees=0 so_compressees=0

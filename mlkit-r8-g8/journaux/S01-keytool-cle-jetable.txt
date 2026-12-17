@@ -1,0 +1,3 @@
+Generating 3,072 bit RSA key pair and self-signed certificate (SHA256withRSA) with a validity of 30 days
+	for: CN=Sentinel QA jetable G8 MLKit, OU=Laboratoire fictif, O=Test uniquement, C=FR
+cle_creee_hors_depot

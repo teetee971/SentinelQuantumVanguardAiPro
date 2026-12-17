@@ -1,0 +1,16 @@
+BASE G8 : produit 2185 + labo 43
+module | G8 produit | NOUVEAU produit | ajoutes | absents | ignores | echecs | erreurs | passes
+app | 2115 | 2115 | 0 | 0 | 0 | 0 | 0 | 2115
+wear-app | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 27
+wearable-contract | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 6
+wearable-security | 37 | 37 | 0 | 0 | 0 | 0 | 0 | 37
+TOTAL | 2185 | 2185 | 0 | 0 | 0 | 0 | 0 | 2185
+doublons produit 0 doublons passe labo 0
+AJOUTES produit: []
+ABSENTS produit: []
+STATUTS CHANGES produit: []
+
+LABO : G8 43 | NOUVEAU 43 | ajoutes 0 | absents 0 | ignores 0 | echecs 0 | erreurs 0 | passes 43
+STATUTS CHANGES labo: []
+Passe labo, tests produit : 2185 | ecart vs passe produit : 0 | statuts differents : 0
+COMPARAISON_G8=IDENTIQUE

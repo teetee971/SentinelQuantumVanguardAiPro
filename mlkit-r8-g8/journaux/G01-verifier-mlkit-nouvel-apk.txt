@@ -1,0 +1,6 @@
+4ae198873d2ec7490569a33fbec94cd1509a0f8900d10d9d42fb1199d943f6e0  /workspace/sentinel-dot/build-g8-mlkit-r8/app/build/outputs/apk/commercialPreview/app-commercialPreview-unsigned.apk
+Lcom/google/mlkit/common/internal/CommonComponentRegistrar;: PASS
+Lcom/google/mlkit/vision/barcode/internal/BarcodeRegistrar;: PASS
+Lcom/google/mlkit/vision/common/internal/VisionCommonRegistrar;: PASS
+Lcom/google/mlkit/vision/text/internal/TextRegistrar;: PASS
+MLKIT_DEX=PASS_STATIQUE

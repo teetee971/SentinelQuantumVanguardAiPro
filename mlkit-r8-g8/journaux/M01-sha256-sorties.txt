@@ -1,0 +1,5 @@
+4ae198873d2ec7490569a33fbec94cd1509a0f8900d10d9d42fb1199d943f6e0  /workspace/sentinel-dot/build-g8-mlkit-r8/app/build/outputs/apk/commercialPreview/app-commercialPreview-unsigned.apk
+6f657707c9770819a5a8610fb7fad6f653ce6fb3ba98fcd50d03f7aea0421b92  /workspace/sentinel-dot/build-g8-mlkit-r8/app/build/outputs/bundle/commercialPreview/app-commercialPreview.aab
+0233f8a64e7926f34cb83c539cd6be2b1da78f42cc4ea407057399f90e5acf61  /workspace/sentinel-dot/build-g8/binaires/app-commercialPreview-unsigned.apk
+-rw-r--r-- 1 box box 122310873 Dec 16 21:02 /workspace/sentinel-dot/build-g8-mlkit-r8/app/build/outputs/apk/commercialPreview/app-commercialPreview-unsigned.apk
+-rw-r--r-- 1 box box  63538872 Dec 16 21:02 /workspace/sentinel-dot/build-g8-mlkit-r8/app/build/outputs/bundle/commercialPreview/app-commercialPreview.aab

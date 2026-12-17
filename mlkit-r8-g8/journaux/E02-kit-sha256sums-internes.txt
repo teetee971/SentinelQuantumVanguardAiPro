@@ -1,0 +1,7 @@
+DEX-G8-V3-AVANT.txt: OK
+DEX-TEMOIN-SYNTHETIQUE.txt: OK
+LISEZ-MOI.txt: OK
+R8-TEMOIN-after.txt: OK
+R8-TEMOIN-before.txt: OK
+Sentinel-G8-MLKit-R8.patch: OK
+Verifier-MLKit-APK.py: OK
